@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 st.set_page_config(page_title="Smart Student Time Planner", layout="wide")
 
 # Header
-st.title("🕒 Smart Student Time Planner — AI Scheduler (Dark)")
+st.title("🕒 Smart Student Time Planner — AI Scheduler ")
 st.markdown("Enter subjects and get a smart day plan tailored to your energy and available time.")
 
 # Sidebar inputs
